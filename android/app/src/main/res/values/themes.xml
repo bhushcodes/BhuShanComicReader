@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.YACReaderNeo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#171717</item>
+        <item name="android:navigationBarColor">#171717</item>
+    </style>
+</resources>

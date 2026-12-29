@@ -1,0 +1,11 @@
+.DS_Store
+reference-yacreader/
+macos/YACReaderNeo/.build/
+macos/YACReaderNeo/dist/
+macos/YACReaderNeo/.swiftpm/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
