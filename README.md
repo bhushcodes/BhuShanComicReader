@@ -1,6 +1,25 @@
-# YACReader Neo-Brutalism Edition (macOS & Android)
+# BhuShanComicReader — Neo-Brutalism Edition (macOS & Android)
 
 Native **macOS** and **Android** comic and manga reader applications inspired by and functionally based on [YACReader](https://github.com/YACReader/yacreader) (GPL v3), redesigned with a high-contrast **Neo-Brutalism** UI.
+
+<p align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="180" alt="Coding Cat" />
+  &nbsp;&nbsp;
+  <img src="https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif" width="180" alt="Reading Cat" />
+</p>
+
+## Links & Connect
+
+- **Official Website**: [https://bhushcodes.github.io/bhushancomicreaderwebsite/](https://bhushcodes.github.io/bhushancomicreaderwebsite/)
+- **Instagram**: [@bhushverse](https://instagram.com/bhushverse)
+- **GitHub**: [@bhushcodes](https://github.com/bhushcodes) • [BhuShanComicReader Repo](https://github.com/bhushcodes/BhuShanComicReader)
+
+<details>
+<summary>🐱 Click for a bonus comic-reading cat GIF!</summary>
+<p align="center">
+  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="240" alt="Happy Cat" />
+</p>
+</details>
 
 ## Projects
 

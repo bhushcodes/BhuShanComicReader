@@ -1,5 +1,6 @@
 .DS_Store
 reference-yacreader/
+website/
 macos/YACReaderNeo/.build/
 macos/YACReaderNeo/dist/
 macos/YACReaderNeo/.swiftpm/
