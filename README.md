@@ -8,9 +8,26 @@
 
 ## Links & Connect
 
-- **Official Website**: [https://bhushcodes.github.io/bhushancomicreaderwebsite/](https://bhushcodes.github.io/bhushancomicreaderwebsite/)
-- **Instagram**: [@bhushverse](https://instagram.com/bhushverse)
-- **GitHub**: [@bhushcodes](https://github.com/bhushcodes) • [BhuShanComicReader Repo](https://github.com/bhushcodes/BhuShanComicReader)
+<p align="left">
+  <a href="https://bhushcodes.github.io/bhushancomicreaderwebsite/">
+    <img src="https://img.shields.io/badge/Official%20Website-bhushcodes.github.io-FFD84D?style=for-the-badge&logo=googlechrome&logoColor=171717" alt="Official Website" />
+  </a>
+  <a href="https://instagram.com/bhushverse">
+    <img src="https://img.shields.io/badge/Instagram-@bhushverse-FF49B0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @bhushverse" />
+  </a>
+  <a href="https://github.com/bhushcodes">
+    <img src="https://img.shields.io/badge/GitHub-@bhushcodes-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @bhushcodes" />
+  </a>
+  <a href="https://github.com/bhushcodes/BhuShanComicReader">
+    <img src="https://img.shields.io/badge/Repo-BhuShanComicReader-7AA7FF?style=for-the-badge&logo=github&logoColor=171717" alt="GitHub Repo" />
+  </a>
+  <a href="https://github.com/bhushcodes/BhuShanComicReader/releases/latest">
+    <img src="https://img.shields.io/badge/macOS-.DMG-A8E6CF?style=for-the-badge&logo=apple&logoColor=171717" alt="Download macOS DMG" />
+  </a>
+  <a href="https://github.com/bhushcodes/BhuShanComicReader/releases/latest">
+    <img src="https://img.shields.io/badge/Android-.APK-9EFF00?style=for-the-badge&logo=android&logoColor=171717" alt="Download Android APK" />
+  </a>
+</p>
 
 <details>
 <summary>🐱 Click for a bonus comic-reading cat GIF!</summary>
